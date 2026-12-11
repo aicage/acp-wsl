@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-12
+
+### Changed
+
+- Updated supported ACP schemas to v1.36.1 and v2.0.0-beta.5.
+
 ## [1.0.5] - 2026-11-28
 
 ### Changed
